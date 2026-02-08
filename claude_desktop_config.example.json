@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "nextcloud": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--with",
+        "webdav4",
+        "/absolute/path/to/nextcloud_mcp_server.py"
+      ]
+    }
+  }
+}
